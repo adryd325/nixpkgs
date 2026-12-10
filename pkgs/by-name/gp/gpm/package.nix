@@ -89,6 +89,7 @@ stdenv.mkDerivation {
   passthru.tests.static = pkgsStatic.gpm;
 
   meta = {
+    mainProgram = "gpm";
     homepage = "https://www.nico.schottelius.org/software/gpm/";
     description = "Daemon that provides mouse support on the Linux console";
     license = lib.licenses.gpl2Plus;
